@@ -14,7 +14,7 @@ This sample shows how to use a file uploader to select a text file, handle the u
 
 ## Prerequisites
 
-- .NET 8.0 SDK
+- .NET 10.0 SDK
 - Visual Studio 2022+ or VS Code
 - Syncfusion license (if required by project packages)
 
